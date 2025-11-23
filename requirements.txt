@@ -1,0 +1,16 @@
+# Core dependencies for Mini Search Engine
+
+# For testing
+pytest==7.4.3
+
+# For better CLI (optional)
+click==8.1.7
+
+# For text processing
+nltk==3.8.1
+
+# For progress bars (optional)
+tqdm==4.66.1
+
+# For burndown charts and visualizations
+matplotlib==3.8.2
